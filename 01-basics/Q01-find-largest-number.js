@@ -8,12 +8,12 @@ function findLargestNumber (arr){
 
     for (let i = 0  ; i < arr.length ; i++){
         if (arr[i] > largestNumber){
-            largestNumber = arr[i]
+            largestNumber = arr[i] ;
         }
     }
 
 
-    return largestNumber
+    return largestNumber ;
 
 }
 
